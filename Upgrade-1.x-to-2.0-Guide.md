@@ -8,4 +8,4 @@ You must use php 7.3 or above (Not tested with PHP 8)
 
 We do not use core folder anymore
 
-`php74   /usr/local/bin/composer.phar  install`
+`php74  -d memory_limit=-1  /usr/local/bin/composer.phar  install`
