@@ -6,6 +6,9 @@ You must use php 7.3 or above (Not tested with PHP 8)
 
 `rm -rf core`
 
+
 We do not use core folder anymore
 
 `php74  -d memory_limit=-1  /usr/local/bin/composer.phar  install`
+
+`rm bootstrap/cache/*`
