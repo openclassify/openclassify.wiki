@@ -1,6 +1,7 @@
 You must use php 7.3 or above (Not tested with PHP 8)
 
 `rm -rf vendor`
+
 `rm -f composer.lock`
 
 `rm -rf core`
