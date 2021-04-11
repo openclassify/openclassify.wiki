@@ -1,0 +1,10 @@
+You must use php 7.3 or above (Not tested with PHP 8)
+
+`rm -rf vendor`
+`rm -f composer.lock`
+
+`rm -rf core`
+
+We do not use core folder anymore
+
+`php74   /usr/local/bin/composer.phar  install`
