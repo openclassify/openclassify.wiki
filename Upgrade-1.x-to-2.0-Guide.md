@@ -11,4 +11,4 @@ We do not use core folder anymore
 
 `php74  -d memory_limit=-1  /usr/local/bin/composer.phar  install`
 
-`rm bootstrap/cache/*`
+`rm -f bootstrap/cache/*`
