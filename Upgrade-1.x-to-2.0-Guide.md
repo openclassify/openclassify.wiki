@@ -12,3 +12,5 @@ We do not use core folder anymore
 `php74  -d memory_limit=-1  /usr/local/bin/composer.phar  install`
 
 `rm -f bootstrap/cache/*`
+
+php artisan addon:reinstall dashboard
