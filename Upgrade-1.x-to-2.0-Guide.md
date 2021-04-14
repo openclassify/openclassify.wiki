@@ -13,4 +13,4 @@ We do not use core folder anymore
 
 `rm -f bootstrap/cache/*`
 
-php artisan addon:reinstall dashboard
+`php74 artisan addon:reinstall dashboard`
