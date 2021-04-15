@@ -1,4 +1,4 @@
-You must use php 7.3 or above (Not tested with PHP 8)
+You must use php 7.3 or above (Not tested with PHP 8 but it should work)
 
 `rm -rf vendor`
 
