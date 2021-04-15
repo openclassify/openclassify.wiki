@@ -6,6 +6,7 @@ You must use php 7.3 or above (Not tested with PHP 8)
 
 `rm -rf core`
 
+Update your composer.json. Pull new version or paste all files and overwrite. 
 
 We do not use core folder anymore
 
