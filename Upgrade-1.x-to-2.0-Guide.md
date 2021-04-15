@@ -16,4 +16,4 @@ We do not use core folder anymore
 
 `php74 artisan addon:reinstall dashboard`
 
-`php artisan migrate --all-addons`
+`php74 artisan migrate --all-addons`
