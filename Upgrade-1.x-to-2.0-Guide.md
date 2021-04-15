@@ -23,3 +23,5 @@ We do not use core folder anymore
 `php74 artisan addon:reinstall dashboard`
 
 `php74 artisan migrate --all-addons`
+
+Create `category_icon` folder from files module
