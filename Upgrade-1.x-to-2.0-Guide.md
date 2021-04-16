@@ -16,12 +16,12 @@ Update your composer.json. Pull new version or paste all files and overwrite.
 
 We do not use core folder anymore
 
-`php74  -d memory_limit=-1  /usr/local/bin/composer.phar  install`
+`php  -d memory_limit=-1  /usr/local/bin/composer.phar  install`
 
 `rm -f bootstrap/cache/*`
 
-`php74 artisan addon:reinstall dashboard`
+`php artisan addon:reinstall dashboard`
 
-`php74 artisan migrate --all-addons`
+`php artisan migrate --all-addons`
 
 Create `category_icon` folder from files module
