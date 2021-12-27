@@ -2,6 +2,9 @@ Web server settings -> WebServers Vhost Template Editor -> Check fpm laravel con
 
 
 Delete these lines for both http and SSL
-`location ~.*.(%proxy_extensions%)$ {`
+
+`
+location ~.*.(%proxy_extensions%)$ {`
             `expires max;`
-`}`
+`}
+`
