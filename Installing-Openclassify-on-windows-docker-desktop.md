@@ -142,6 +142,12 @@ run ``` git config core.fileMode false ```
 
 run ``` composer install ```
 
+run ``` composer require laravel/sail --dev ```
+
+in the ``config/app.php`` in ``providers`` add this line:
+
+``` \Laravel\Sail\SailServiceProvider::class, ```
+
 rename .env-sail to .env
 
 run ``` ./vendor/laravel/sail/bin/sail up -d ```
@@ -169,7 +175,7 @@ you can change this username and password in the .env file before running ``./ve
 
 ### Important: All php artisan <artisan command> command must run like ```./vendor/laravel/sail/bin/sail artisan <artisan command>```
 
-***DONT RUN COMMAND OUT OF SAIL***
+***DON'T RUN COMMANDS WITHOUT SAIL***
 
 
 Access to project on Windows
