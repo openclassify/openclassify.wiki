@@ -144,7 +144,7 @@ run ``` composer install ```
 
 run ``` composer require laravel/sail --dev ```
 
-in the ``config/app.php`` in ``providers`` add this line:
+in ``config/app.php`` in ``providers`` add this line:
 
 ``` \Laravel\Sail\SailServiceProvider::class, ```
 
