@@ -182,7 +182,7 @@ Access to project on Windows
 
 in File Explorer on Windows
 
-\\wsl$\Ubuntu-20.04\home\{USER}\openclassify
+``` \\wsl$\Ubuntu-20.04\home\{USER}\openclassify ```
 
 replace {USER} with your WSL ubuntu-20.04 username
 
