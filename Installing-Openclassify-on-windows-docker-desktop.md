@@ -35,7 +35,7 @@ open it
 
 It will start installing ubuntu on your windows and ask for a username and password
 
-set a username and password for it.
+set a username and password.
 
 ## 4. Docker Desktop, WSL2, and ubuntu configuration
 
