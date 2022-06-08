@@ -33,9 +33,7 @@ Download Ubuntu 20.04.4 LTS and install it on the windows store
 
 open it
 
-It will start installing ubuntu on your windows and ask for a username and password
-
-set a username and password.
+It will start installing ubuntu on your windows and ask for a username and password, so set username and password.
 
 ## 4. Docker Desktop, WSL2, and ubuntu configuration
 
