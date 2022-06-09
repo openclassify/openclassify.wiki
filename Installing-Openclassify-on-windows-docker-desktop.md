@@ -146,11 +146,15 @@ in ``config/app.php`` in ``providers`` add this line:
 
 ``` \Laravel\Sail\SailServiceProvider::class, ```
 
-rename .env-sail to .env
+run ``` mv .env-sail .env ```
 
-run ``` ./vendor/laravel/sail/bin/sail up -d ```
+run ``` alias sail="./bin/sail" ```
 
-run ``` ./vendor/laravel/sail/bin/sail artisan install --ready ```
+run ``` sail build --no-cache ```
+
+run ``` sail up -d ```
+
+run ``` sail artisan install --ready ```
 
 openclassify installed
 
@@ -168,10 +172,12 @@ http://localhost:88888
 
 username: root
 
-you can change this username and password in the .env file before running ``./vendor/laravel/sail/bin/sail up -d`` command
+you can change this username and password in the .env file before running ``sail up -d`` command
 
 
-### Important: All php artisan <artisan command> command must run like ```./vendor/laravel/sail/bin/sail artisan <artisan command>```
+### Important: All php artisan <artisan command> command must run like ```sail artisan <artisan command>```
+
+### run composer with sail: ``` sail composer <command> ```
 
 ***DON'T RUN COMMANDS WITHOUT SAIL***
 
@@ -184,5 +190,5 @@ in File Explorer on Windows
 
 replace {USER} with your WSL ubuntu-20.04 username
 
-also you can open from this address in the Phpstorm or any IDE
+also, you can open from this address in the Phpstorm or any IDE
 
