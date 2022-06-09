@@ -77,56 +77,7 @@ you should see something like this:
 
 try ```composer --version``` if it does not install so install it from [HERE](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-composer-on-ubuntu-20-04)
 
-## 7. Setting up GitHub SSH Key
-on Ubuntu 20.04
-
-run ``` ssh-keygen -t ed25519 -C "openclassify" ```
-note: you can replace openclassify with anything you want it is a comment for your ssh key.
-
-![image](https://user-images.githubusercontent.com/100101497/172409127-0d97bec7-5258-4b27-9f50-74be4fdf82c0.png)
-
-press ENTER
-
-![image](https://user-images.githubusercontent.com/100101497/172409481-e92a3d97-5006-4f32-95d6-5d1ebb745ec1.png)
-
-you do not need passphrase so press ENTER
-press ENTER again
-
-![image](https://user-images.githubusercontent.com/100101497/172409913-e791162b-a337-42ab-87fb-df7afdf825ac.png)
-
-
-access to your ssh key by
-
-``` cd ~```
-
-``` cat ./ssh/id_ed25519.pub ```
-copy your ssh key then open your github account
-
-go to settings
-
-![image](https://user-images.githubusercontent.com/100101497/172410516-d49daf50-f385-4874-b54a-cb71f205db63.png)
-
-go to SSH and GPG keys
-
-![image](https://user-images.githubusercontent.com/100101497/172410767-7108f9f7-2234-4372-87ca-39e9c7342698.png)
-
-click on new SSH key
-
-![image](https://user-images.githubusercontent.com/100101497/172411084-5c1b2920-dd20-43bd-a3b7-e1de434c60a0.png)
-
-paste your key in the key input and then click on ```add ssh key``` button
-
-![image](https://user-images.githubusercontent.com/100101497/172411387-288a57e3-b6e4-486b-95ce-cc827b7959dc.png)
-
-open ubuntu wsl
-and run
-``` ssh -T git@github.com ```
-
-you should see something like this: 
-
-![image](https://user-images.githubusercontent.com/100101497/172412425-f64c9685-5f10-4af6-bbd5-3c2d0d0888b4.png)
-
-## 8. Install openclassify
+## 7. Install openclassify
 
 open ubuntu
 
