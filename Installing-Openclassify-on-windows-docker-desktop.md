@@ -83,7 +83,7 @@ open ubuntu
 
 run ``` cd ~ ```
 
-run ``` git clone [git@github.com:openclassify/openclassify.git](https://github.com/openclassify/openclassify.git) ```
+run ``` git clone https://github.com/openclassify/openclassify.git ```
 
 run ``` cd  openclassify ```
 
